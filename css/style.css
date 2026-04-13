@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Poppins',sans-serif;
+    text-decoration:none;
+}
+
+body{
+   background: linear-gradient(135deg, #667eea, #764ba2);
+   min-height: 100vh;
+   display:flex;
+   align-items:center;
+   justify-content:center;
+   overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container{
+    max-width: 1100px;
+    width:100%;
+}
+
+/* FLEX LAYOUT */
+.form-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    gap:40px;
+}
+
+/* LEFT SIDE */
+.form-left{
+    width:50%;
+    color:white;
+}
+
+.form-left h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.form-left p{
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+.form-left a{
+    display:inline-block;
+    background:white;
+    color:black;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* RIGHT SIDE (FORM) */
+.form-right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.form-container{
+     width:100%;
+     max-width:400px;
+     background:#fff;
+     padding:40px;
+     border-radius:20px;
+     box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+}
+
+/* TEXT */
+.welcome-text{
+    margin-bottom:25px;
+}
+
+.welcome-text h2{
+    font-size:28px;
+}
+
+.welcome-text p{
+    font-size:14px;
+    color:#777;
+}
+
+/* FORM */
+form div{
+    display:flex;
+    flex-direction:column;
+    margin:15px 0;
+}
+
+form label{
+    font-weight:500;
+    font-size:13px;
+    margin-bottom:5px;
+}
+
+form input{
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+}
+
+form input:focus{
+    border-color:#667eea;
+}
+
+/* FORGOT PASSWORD */
+.forgot-pass{
+    font-size:12px;
+    color:#667eea;
+    display:inline-block;
+    margin-top:5px;
+}
+
+/* BUTTON */
+form button{
+    margin-top:20px;
+    width: 100%;
+    padding:12px;
+    color: white;
+    background:#667eea;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#5a67d8;
+}
+
+/* SIGNUP TEXT */
+.form-details p{
+    margin-top:15px;
+    font-size:12px;
+    
+}
+
+.form-details span a{
+    font-weight: bold;
+    color:#667eea;
+}
